@@ -1,4 +1,5 @@
 public class Procesador {
+    //Hacemos las variables y su constructor y su getter
     private int nucleos;
 
     public Procesador(int nucleos) {
